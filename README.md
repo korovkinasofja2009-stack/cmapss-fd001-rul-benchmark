@@ -3,6 +3,7 @@
 
 * **Author:** Sofia Korovkina
 * **Submission:** International STEM Research Challenge (ISRC) Journal, 2026
+* **Full Paper (PDF):** [Korovkina_ISRC_2026_Turbofan_RUL_Final.pdf](./Korovkina_ISRC_2026_Turbofan_RUL_Final.pdf)
 
 ## Overview
 This repository contains the complete, leakage-free Python pipeline used to evaluate multivariate gas-path sensor models against a cycle-only linear baseline on the NASA C-MAPSS FD001 turbofan simulation dataset.
